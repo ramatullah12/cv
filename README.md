@@ -32,3 +32,9 @@ Project ini sekarang memiliki **2 Versi CV Profesional** yang siap dibuka di bro
 2. **Download PDF Langsung**: Tombol 1-klik untuk langsung mendownload file `.pdf` ke komputer tanpa repot setting print.
 3. **Cetak Browser (Ctrl+P)**: Opsi cetak native browser untuk hasil vektor tajam.
 4. **Isi Asli Terjaga**: Seluruh konten dan kata-kata dari kedua dokumen PDF asli tetap dipertahankan secara utuh tanpa ada yang diubah atau ditambahkan.
+
+
+
+## LINK FILE
+FRONTED = file:///D:/cv/cv/cv-frontend-developer.html
+HR _SITE = file:///D:/cv/cv/cv-hr-site.html
