@@ -36,9 +36,6 @@ Project ini sekarang memiliki **2 Versi CV Profesional** yang siap dibuka di bro
 
 
 ## LINK FILE:
-1.<a href="file:///D:/cv/cv/cv-frontend-developer.html">
-    FRONTEND
-</a>
-2. <a href="file:///D:/cv/cv/cv-hr-site.html">
-    HR_SITE
-</a>
+
+1. **FRONTEND DEVELOPER:** [Buka CV Frontend Developer](file:///D:/cv/cv/cv-frontend-developer.html)
+2. **HR SITE:** [Buka CV HR Site](file:///D:/cv/cv/cv-hr-site.html)
