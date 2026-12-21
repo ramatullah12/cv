@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Yuan Ramatullah - HR Site Applicant (1 Halaman A4)</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Library untuk 1-Klik Unduh Langsung PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <!-- Floating Toolbar -->
+  <aside class="toolbar no-print">
+    <div class="toolbar-left">
+      <!-- Switcher Antar CV -->
+      <nav class="cv-switcher">
+        <a href="index.html" class="tab-btn active">
+          📄 CV 1: HR Site &amp; Data
+        </a>
+        <a href="cv-frontend-developer.html" class="tab-btn">
+          💜 CV 2: Developer (Purple)
+        </a>
+      </nav>
+      <span class="paper-badge">
+        Standar Kertas: <strong>A4 (Warna Putih Bersih)</strong>
+      </span>
+      <span class="badge-ats">✓ ATS-Friendly</span>
+    </div>
+
+    <div class="toolbar-actions">
+      <!-- Tombol Unduh Langsung PDF -->
+      <button class="btn-primary" onclick="downloadDirectPDF()" id="btnDownload">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download PDF Langsung
+      </button>
+
+      <!-- Tombol Cetak Browser -->
+      <button class="btn-secondary" onclick="window.print()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 6 2 18 2 18 9"></polyline>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <rect x="6" y="14" width="12" height="8"></rect>
+        </svg>
+        Cetak / Save as PDF (Ctrl+P)
+      </button>
+    </div>
+  </aside>
+
+  <!-- Canvas Lembar A4 -->
+  <div class="page-wrapper">
+    <article class="a4-sheet" id="cv-sheet">
+      
+      <!-- HEADER -->
+      <header class="cv-header">
+        <h1 class="name">YUAN RAMATULLAH</h1>
+        <div class="role">HR SITE APPLICANT | DATA &amp; ADMINISTRATIVE SUPPORT</div>
+        
+        <div class="contact-bar">
+          <span class="contact-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            085726260786
+          </span>
+          <span class="bullet-divider">•</span>
+          <span class="contact-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <a href="mailto:yuantullah@gmail.com">yuantullah@gmail.com</a>
+          </span>
+          <span class="bullet-divider">•</span>
+          <span class="contact-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            <a href="https://www.linkedin.com/in/yuan-ramatullah-24980a36a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/yuan-ramatullah</a>
+          </span>
+          <span class="bullet-divider">•</span>
+          <span class="contact-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            <a href="https://github.com/ramatullah12" target="_blank" rel="noopener noreferrer">github.com/ramatullah12</a>
+          </span>
+        </div>
+      </header>
+
+      <hr class="header-divider">
+
+      <!-- SUMMARY -->
+      <section class="cv-section">
+        <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
+        <p class="section-text">
+          Information Systems graduate (GPA: 3.47/4.00) with proven internship experience in structured database administration, automated data processing, inventory tracking, and operational business support. Skilled in maintaining high data accuracy, engineering tracking mechanisms, and streamlining administrative documentation. Demonstrates strong analytical acumen, disciplined organizational abilities, and proactive problem-solving, highly driven to contribute effectively to HR Site administration, personnel data management, and operational project workflows.
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="cv-section">
+        <h2 class="section-title">EDUCATION</h2>
+        <div class="item-header">
+          <div class="item-left">
+            <span class="institution">Universitas Multi Data Palembang</span>
+            <span class="separator">|</span>
+            <span class="major">Bachelor of Information Systems (S1)</span>
+          </div>
+          <span class="item-date">Sep 2022 – Aug 2026</span>
+        </div>
+        <ul class="bullet-list single-line">
+          <li><strong>Academic Standing:</strong> Cumulative GPA: <strong>3.47 / 4.00</strong></li>
+        </ul>
+      </section>
+
+      <!-- WORK EXPERIENCE -->
+      <section class="cv-section">
+        <h2 class="section-title">WORK EXPERIENCE</h2>
+        
+        <!-- Experience 1 -->
+        <div class="experience-block">
+          <div class="item-header">
+            <div class="item-left">
+              <span class="position">Fullstack Web Developer Intern</span>
+              <span class="separator">|</span>
+              <span class="company">PT Kedaton Sejahtera Abadi</span>
+            </div>
+            <span class="item-date">Sep 2025 – Jan 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Database Management:</strong> Administered and optimized structured relational databases using MySQL and Laravel Eloquent ORM to ensure accessible, well-organized business records.</li>
+            <li><strong>Data Processing &amp; Records:</strong> Engineered data management modules to streamline property information handling, real-time availability tracking, and transaction records.</li>
+            <li><strong>Data Validation &amp; Integrity:</strong> Implemented robust input validation and security mechanisms to maintain zero error rate and safeguard data integrity.</li>
+            <li><strong>Information Retrieval:</strong> Developed optimized search and multi-criteria filtering systems, significantly accelerating data lookup and administrative processing.</li>
+            <li><strong>System &amp; Operational Support:</strong> Facilitated seamless business operations through database integration, active maintenance, and timely operational support.</li>
+          </ul>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience-block">
+          <div class="item-header">
+            <div class="item-left">
+              <span class="position">Fullstack Web Developer Intern</span>
+              <span class="separator">|</span>
+              <span class="company">PT Rachmat Kelantan Sakti</span>
+            </div>
+            <span class="item-date">Jan 2026 – Jun 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Inventory Tracking System:</strong> Architected a centralized inventory system to monitor spare parts availability, restock thresholds, and equipment stock records.</li>
+            <li><strong>Maintenance Data Monitoring:</strong> Developed an equipment maintenance tracking tool to systematically record service histories, inspection logs, and maintenance schedules.</li>
+            <li><strong>Operational Fleet Logistics:</strong> Built an equipment reservation module to coordinate vehicle and machinery allocation across multiple active project sites.</li>
+            <li><strong>Database Synchronization:</strong> Synchronized inventory and maintenance databases to automate part deduction workflows and eliminate data discrepancies.</li>
+            <li><strong>Operational Reporting:</strong> Provided structured records and operational reporting to support site leadership in maintenance scheduling and asset allocation.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SKILL & LANGUAGE -->
+      <section class="cv-section">
+        <h2 class="section-title">SKILLS &amp; LANGUAGES</h2>
+        <ul class="bullet-list skill-list">
+          <li><strong>Technical &amp; Administrative Skills:</strong> Microsoft Office (Word, Advanced Excel, PowerPoint), Data Management &amp; Entry, Database Management (MySQL, Database Design, Eloquent ORM), Data Processing, Validation &amp; Reporting, Documentation Management, Inventory Tracking, PHP, Laravel, JavaScript, React.js, REST API, Git, GitHub, Tableau, Visual Studio Code, Postman, XAMPP, CRUD Architecture.</li>
+          <li><strong>Core Competencies &amp; Soft Skills:</strong> Problem Solving, Team Collaboration, Professional Communication, Critical Thinking, Adaptability, Time Management, Fast Learner, High Attention to Detail, Organizational Skills, Analytical Thinking.</li>
+          <li><strong>Languages:</strong> Indonesian (Native / Mother Tongue), English (Intermediate / Professional Working Proficiency).</li>
+        </ul>
+      </section>
+
+    </article>
+  </div>
+
+  <script>
+    function downloadDirectPDF() {
+      const btn = document.getElementById('btnDownload');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = '⏳ Menyiapkan PDF...';
+      btn.disabled = true;
+
+      const element = document.getElementById('cv-sheet');
+
+      const opt = {
+        margin:       0,
+        filename:     'CV_Yuan_Ramatullah_HR_SITE.pdf',
+        image:        { type: 'jpeg', quality: 1.0 },
+        html2canvas:  { 
+          scale: 2, 
+          useCORS: true, 
+          letterRendering: true, 
+          scrollY: 0,
+          backgroundColor: '#ffffff' /* Memastikan kertas 100% putih bersih */
+        },
+        jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+      };
+
+      if (window.html2pdf) {
+        html2pdf().set(opt).from(element).save().then(() => {
+          btn.innerHTML = originalText;
+          btn.disabled = false;
+        }).catch(() => {
+          btn.innerHTML = originalText;
+          btn.disabled = false;
+          window.print();
+        });
+      } else {
+        window.print();
+        btn.innerHTML = originalText;
+        btn.disabled = false;
+      }
+    }
+  </script>
+
+</body>
+</html>
